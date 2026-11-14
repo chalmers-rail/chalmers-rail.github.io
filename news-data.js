@@ -9,6 +9,30 @@
 */
 const RAIL_NEWS = [
   {
+    sortDate: "2026-11-24",
+    date: "24–25 November 2026",
+    category: "Workshop",
+    type: ["Workshop", "Talk"],
+    title: "euROBIN-sponsored workshop: Education and Research Using CloudPendulum Technology",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLSdswkzM1Gg-r0VH1p3R3tckln7K59PMp7tKbvQ41ExTj1ISKA/viewform",
+    linkText: "Register →",
+    body: `<p>Shivesh Kumar is leading a two-day workshop, <strong>"Education and Research Using CloudPendulum
+Technology,"</strong> sponsored by the <strong>euROBIN</strong> European network of excellence in robotics, at
+Centre Inria de l'Université de Lorraine, Nancy, France.</p>
+<p>The workshop gives a practical introduction to CloudPendulum — Chalmers' canonical underactuated robotic
+systems (simple and double pendulums) for teaching and research, accessible 24/7 through an associated cloud
+service for high-frequency position, velocity, and torque control at scale. Participants get hands-on experience
+with both the physical hardware and its cloud-based counterpart, implementing optimal control and
+learning-based methods on real robots, locally and via the cloud.</p>
+<p>The program also includes invited talks by Konstantinos Chatzilygeroudis (University of Patras) on real-time
+model predictive control for the pendubot swing-up, and Dr. Shubham Vyas (DFKI) on RealAIGym, the education and
+research platform for studying athletic intelligence. The workshop is open to all backgrounds and levels of
+expertise, with remote participation available via videoconference.</p>
+<p>Local organizer: <a href="https://members.loria.fr/EMingoHoffman/" target="_blank">Enrico Mingo Hoffman</a>
+(ISFP Researcher, Inria Center of the University of Lorraine &amp; Loria).</p>`,
+    tags: ["CloudPendulum", "euROBIN", "Workshop", "Underactuated Robotics"],
+  },
+  {
     sortDate: "2026-11-15",
     date: "15 November 2026",
     category: "Award",
