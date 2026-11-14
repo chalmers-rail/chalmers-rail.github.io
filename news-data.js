@@ -9,6 +9,45 @@
 */
 const RAIL_NEWS = [
   {
+    sortDate: "2026-11-15",
+    date: "15 November 2026",
+    category: "Award",
+    type: ["Award"],
+    title: "Pedagogical Prize presented at Chalmers Annual Ceremony 2026",
+    link: "https://www.chalmers.se/en/current/news/chalmers-annual-ceremony-2026-news-piece-w-images/",
+    linkText: "Read article →",
+    body: `<div class="project-desc-row">
+<p>
+Shivesh Kumar's Chalmers Pedagogical Prize 2026 was presented at the <strong>Chalmers Annual Ceremony
+2026</strong>, the university's academic ceremony centred on the presentation of prizes and medals recognising
+Chalmers-related achievements, held around the anniversary of Chalmers' founding on 5 November 1829. He received
+the prize alongside fellow recipients Åke Fäldt (Physics and Astronomy) and Gregory Gay (Computer Science and
+Engineering).
+</p>
+<img src="assets/awards/pedagogical_prize.jpeg" alt="Shivesh Kumar receiving the Pedagogical Prize at the Chalmers Annual Ceremony 2026" class="project-photo" style="width:380px" />
+</div>`,
+    tags: ["Award", "Pedagogical Prize", "Chalmers Annual Ceremony"],
+  },
+  {
+    sortDate: "2026-11-14",
+    date: "14 November 2026",
+    category: "Talk",
+    type: ["Talk"],
+    title: "Shivesh Kumar appointed Docent, to give inaugural lecture",
+    link: "https://www.chalmers.se/en/current/calendar/me-docent-lecture-shivesh-kumar/?culture=sv&rnd=1794486531578",
+    linkText: "Lecture announcement →",
+    body: `<p>Shivesh Kumar has been appointed <strong>Docent</strong> at Chalmers University of Technology.
+He will mark the appointment with an inaugural docent lecture, <strong>"A Holistic Perspective for
+Developing Athletic Intelligence in Robots,"</strong> on <strong>Monday, 7 December 2026, 10:00–12:00</strong>
+at the Virtual Development Lab, Chalmers Tvärgata 4c, Gothenburg.</p>
+<p>The lecture will give an overview of Kumar's research on the dynamics and control of robots aimed at
+animal-like physical and athletic intelligence — an optimization-based framework linking dynamics, motion
+planning, control, learning, and estimation. It will cover modelling and control of series-parallel hybrid
+robots, the RealAIGym and CloudPendulum benchmarking platforms for underactuated systems, co-design of robot
+hardware and control, and extensions of this work to underwater, space, and quantum computing applications.</p>`,
+    tags: ["Docent", "Inaugural Lecture", "Athletic Intelligence"],
+  },
+  {
     sortDate: "2026-11-02",
     date: "2 November 2026",
     category: "Open Position",
