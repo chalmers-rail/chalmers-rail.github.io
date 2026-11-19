@@ -9,6 +9,20 @@
 */
 const RAIL_NEWS = [
   {
+    sortDate: "2026-11-18",
+    date: "18 November 2026",
+    category: "Talk",
+    type: ["Talk"],
+    title: "Invited talk on CloudPendulum at the University of Georgia",
+    link: "",
+    linkText: "",
+    body: `<p>At the invitation of Prof. Prashant Doshi, Shivesh Kumar gave an invited talk on
+<strong>CloudPendulum</strong> to students in his <strong>CSCI (ARTI) 4600/6600: Reinforcement Learning</strong>
+course at the University of Georgia, introducing the platform's cloud-accessible underactuated hardware as a
+testbed for implementing and benchmarking reinforcement learning methods.</p>`,
+    tags: ["CloudPendulum", "Invited Talk", "Reinforcement Learning"],
+  },
+  {
     sortDate: "2026-11-24",
     date: "24–25 November 2026",
     category: "Workshop",
