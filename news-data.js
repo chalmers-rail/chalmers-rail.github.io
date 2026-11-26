@@ -9,6 +9,26 @@
 */
 const RAIL_NEWS = [
   {
+    sortDate: "2026-11-26",
+    date: "20–22 December 2026",
+    category: "Conference · Paper",
+    type: ["Conference"],
+    title: "Two papers accepted at IPRoMM 2026, Bengaluru, India",
+    link: "",
+    linkText: "",
+    body: `<p>Two papers from RAIL have been accepted at the 4th International and 16th National Conference on
+Industrial Problems on Machines and Mechanisms (IPRoMM 2026) in Bengaluru, India:</p>
+<ul>
+  <li><strong>FIDO: An LLM-powered University Campus Tour Guide Robot Dog</strong> — Xiaoyang Chen, Zifeng Liao,
+    Shijie Zhou, Petri T. Piiroinen &amp; Shivesh Kumar
+    <a href="https://youtu.be/QeHS3kVj9JA?si=DlBVsrclVqB-EzG8" target="_blank" class="pub-doi">Video →</a></li>
+  <li><strong>Are Humanoids Ready for the Factory? A Case Study on Time, Tools and Talent for Potential
+    Deployment</strong> — Joan Badia i Torres, Raphael Stöckner, Sahánd Wagemakers, Shijie Zhou &amp; Shivesh Kumar
+    <a href="https://youtu.be/R6NHzzf625w?si=x0F-qXWTw_i7MjV8" target="_blank" class="pub-doi">Video →</a></li>
+</ul>`,
+    tags: ["IPRoMM 2026", "Conference", "Humanoid Robots", "Legged Robots"],
+  },
+  {
     sortDate: "2026-11-18",
     date: "18 November 2026",
     category: "Talk",
